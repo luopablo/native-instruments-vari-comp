@@ -75,3 +75,4 @@ It does. Enabling the 120 Hz or 200 Hz setting removes low frequencies from the 
 Vari Comp is a product of Native Instruments GmbH. Windows, VST, and VST3 are trademarks of their respective owners. Version numbers and release dates listed here reflect the published release history.
 
 <!-- m:e8c240b68a -->
+
